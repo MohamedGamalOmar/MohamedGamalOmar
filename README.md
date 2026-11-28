@@ -211,7 +211,7 @@ Shipped 3 national government platforms: MCIT, Consumer Protection Agency and Mi
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedGamalOmar/MohamedGamalOmar/output/snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedGamalOmar/MohamedGamalOmar/output/snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohamedGamalOmar/MohamedGamalOmar/output/snake.svg"/>
     <img src="https://raw.githubusercontent.com/MohamedGamalOmar/MohamedGamalOmar/output/snake.svg" alt="Contribution snake animation"/>
   </picture>
