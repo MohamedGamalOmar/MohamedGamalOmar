@@ -1,203 +1,114 @@
-![MasterHead](https://i.redd.it/bpxxqqvps4h91.gif)
-<h1 align="center">Hi 👋, I'm Mohamed Gamal</h1>
-<h3 align="center">Frontend Developer (Vue.js | React.js)</h3>
+<img width="100%" alt="Mohamed Gamal banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e75b6&height=220&section=header&text=Mohamed%20Gamal&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Frontend%20Engineer%20%7C%20Vue.js%20%7C%20Nuxt%20%7C%20React%20%7C%20Next.js&descSize=18&descAlignY=60" />
 
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/ee/ed/e2/eeede229147eb053fe863ef1cc7faf0b.gif" />
-
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=MohamedGamalOmar&label=Profile%20views&color=0e75b6&style=flat" alt="MohamedGamalOmar" /> 
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0E75B6&center=true&vCenter=true&width=640&lines=Vue.js+%7C+Nuxt+%7C+Pinia;React+%7C+Next.js+%7C+Redux;TypeScript+%7C+Tailwind+CSS;Open+to+Frontend+Engineer+roles" alt="Typing animation of my stack" /></a>
 </p>
 
----
-
-### 👨‍💻 About Me:
-- 🎓 **Bachelor's Degree**: Computer Science and Artificial Intelligence, Benha University (GPA: 3.18)
-- 💬 **Ask me about**: Vue.js, React.js, Redux, JavaScript, Tailwind Css and Responsive Web Design  
-- 📫 **Reach me at**: [mohammedgamal.tech@gmail.com](mailto:mohammedgamal.tech@gmail.com) | **+20 01021595806**  
-- 🔗 **LinkedIn**: [Mohamed Gamal](https://www.linkedin.com/in/mohamed-gamal-omar/)
-- ⚡ **Fun fact**: I love building scalable web applications and staying up-to-date with the latest frontend technologies!  
-
----
-
-### 🎓 Education
-
-
-#### 🏫 **Bachelor's Degree in Computer Science**
-
-- ![University Badge](https://img.shields.io/badge/Benha_University-0055A4?style=flat&logo=university&logoColor=white)
-- ![GPA Badge](https://img.shields.io/badge/GPA-3.18/4.0-brightgreen)
-- ![Duration Badge](https://img.shields.io/badge/Duration-October%202020%20–%20June%202024-yellow)
-
----
-
-<h3 align="left">🌐 Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/mohamed-gamal-omar/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn - Mohamed Gamal" height="40" width="40" />
-  </a>
-  <a href="https://github.com/MohamedGamalOmar" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub - Mohamed Gamal" height="40" width="40" />
-  </a>
-  <a href="https://wa.me/201021595806" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="Whatsapp - Mohamed Gamal" height="40" width="40" />
-  </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-gamal-omar/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed_Gamal-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://mohamedgamal-tech.vercel.app"><img src="https://img.shields.io/badge/Portfolio-mohamedgamal--tech.vercel.app-000000?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:mohammedgamal.tech@gmail.com"><img src="https://img.shields.io/badge/Email-mohammedgamal.tech@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=MohamedGamalOmar&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
-<br>
+## About
 
+I'm a Frontend Engineer in Cairo, Egypt, with 3+ years of experience building large-scale government platforms and enterprise CRM systems. I work mostly with Vue.js, Nuxt, React, Next.js, TypeScript and Tailwind CSS, and I care about component architecture, state management, REST API integration and performance.
 
-### 💼 Experience
+- Currently building frontend features across the 12 core modules of **LISTA CRM**, a real estate operating platform, at E-Systematic.
+- Previously contributed to 3 national government platforms at TurnDigital: **MCIT**, the **Consumer Protection Agency** and **Misr Quran Radio**.
+- Ask me about: Vue.js, Nuxt, React, Next.js, TypeScript, Tailwind CSS and responsive web design.
 
----
+## Tech stack
 
-#### Frontend Developer | TurnDigital (Software House)
-*April 2025 – Present | Maadi, Cairo, Egypt*
-
-- Worked on large-scale Egyptian government projects including systems related to Ministry of MCIT
-(Ministry of Communications and Information Technology), CPA (Customer Protection Agency) and Misr
-Quran Radio. Specializing in Vue.js, Pinia, Vuex, TypeScript, SCSS, Tailwind CSS and Agile
-methodologies. Responsible for developing scalable and modular user interfaces, integrating REST
-APIs, and implementing complex end-to-end business requirements. Work includes close collaboration
-with backend and UI teams to deliver complete and well-structured features. Key duties involve building
-reusable UI components, managing application state efficiently, ensuring responsive cross-browser
-layouts, optimizing performance, enhancing user experience, and contributing to architectural
-improvements across projects.
-
----
-
-#### Frontend Web Development Internship | ARIB Company
-*Jul 2024 – Sep 2024 | Cairo, Egypt*
-
-- Developed a fully responsive **e-commerce website prototype** using **React.js, Redux, and Bootstrap**.
-- Engineered a **dynamic product catalog** with advanced filtering and sorting features.
-- Integrated a **shopping cart and checkout system**, applying **React’s state management** for seamless user interactions.
-- Optimized the **mobile user interface**, ensuring a smooth and intuitive experience across devices.
-
----
-
-#### Frontend Web Development Internship | Information Technology Institute (ITI)
-*July 2023 – Sept 2023 | Menofia, Egypt*
-
-- Developed dynamic web applications using **HTML, CSS, JavaScript, Bootstrap, React, and Redux**.
-- Built responsive, mobile-first interfaces with **Bootstrap**, ensuring seamless user experience across devices.
-- Gained in-depth knowledge of **React’s component-based architecture**, state management, and lifecycle methods.
-- Implemented **client-side routing with React Router** and managed global state with **React Redux**.
-- Collaborated on **prototyping** and delivering user-friendly web designs efficiently.
-
----
-
-
-### 🚀 Projects
-
----
-
-#### [Cairo Quran Radio](https://misrquran.gov.eg) | Vue.js, Scss, VueX, REST API
-- The Official Website of the Quran Radio in Cairo, that is offering the ability to listen to Quran Radio, also
-allowing users to read the Quran as text and much more.
-- Built Live Radio with auto-updating program schedule based on Cairo Time Zone
-- Created audio programs, episodes, and Quran recordings listing and details pages.
-- Built a global sticky audio player used across the entire platform.
-- Built a full admin system for CRUD operations: audio files, recordings, programs, and live radio paragraphs.
-
----
-
-#### CPA - Customer Protection Agency | To Be Released | Vue.js, Pinia , Scss, Tailwind CSS, REST API
-- The Official Website of National Customer Protection Agency that enable citizens to electronically submit and
-track complaints regarding unfair trade practices and product safety concerns.
-- Built the entire project from scratch including full authentication, authorization, and profile management.
-- Built multi-step complain submission form with validation, listing, and detailed pages with date range and
-complain number filtering.
-- Allowed users to upload files and receive documents or comments request notifications from CPA staff.
-- Built informative agency pages, media center, newsletter and much more, ensured a clean and responsive UI.
-
----
-
-#### MCIT - Ministry of Communication & Information Technology | To Be Released
-- The Official Website of the Ministry of Communication and Information Technology, that will be available for
-both public users and internal Employees
-- Built listing and details pages like Tenders, Indicators, Posts, and Communications.
-- Created a global Print Specific Section utility that Prints only required parts of details pages and
-Excludes irrelevant content.
-
----
-
-#### [Kids-Kiosk Ecommerce](https://github.com/MohamedGamalOmar/KidsKiosk) | React.js, TypeScript, Redux, Tailwind CSS, REST API, Stripe
-** 🚀 Powerful Admin Dashboard  
-- 📊 Real-time analytics for sales and performance tracking.  
-- 🛒 Efficient product management (add, edit, and delete).  
-- 📦 Order tracking system for streamlined fulfillment.  
-
-** 🛒 Seamless Shopping Experience  
-- 🔍 Dynamic product browsing with filtering and sorting.  
-- 🛍️ Efficient cart management and smooth checkout process.  
-
-** 🔐 Enhanced Security Measures  
-- ✅ Multi-step authentication with OTP verification.  
-- 🔑 Password recovery system for secure access.  
-
-** 📞 Customer Support & Interaction  
-- 💬 Responsive contact system for inquiries and feedback.  
-
----
-
-#### [LinkedIn Clone](https://github.com/MohamedGamalOmar/Linkedin-Clone) | React.js, Redux, Bootstrap, Firebase
-- **User Authentication**: Integrated **Firebase Google authentication** for secure user sign-in.
-- **Post Management**: Built features allowing users to **create, update, and delete posts**.
-- **Saved Items**: Developed functionality for users to **save posts** to a personal collection for future reference.
-- **Like and Comment System**: Enabled users to interact with posts by liking and commenting, enhancing engagement.
-- **User Profiles**: Designed and implemented **profile pages** displaying users' personal information.
-
----
-
-#### [Student Assistant](https://github.com/MohamedGamalOmar/Chatbot_Project) | React.js, Context API, Bootstrap, Firebase
-- **Chatbot Integration**: Developed a **conversational chatbot** to assist students in interacting with the system.
-- **Community Engagement**: Facilitated peer-to-peer interaction through a **dedicated discussion chat** for sharing experiences and collaborating on coursework.
-- **Course Management**: Implemented features allowing students to **browse courses, access materials, and monitor their academic progress**.
-- **Course Uploads**: Allowed administrative users to **upload and manage course information**.
-- **Feedback Handling**: Built a **feedback system** allowing students to submit suggestions, with administrative review for continuous improvement.
-
----
-
-
-#### [Social App](https://github.com/MohamedGamalOmar/social_app) | JavaScript, Bootstrap, REST API
-- **User Authentication**: Implemented **secure sign-up and login** functionality.
-- **Data Persistence**: Utilized **local and session storage** for user data management.
-- **Post Management**: Enabled users to **create, update, and delete their posts**.
-- **Interactive Comments**: Facilitated **real-time commenting** on posts, enhancing user interaction.
-- **User Profiles**: Designed comprehensive profiles for users to view personal information and past activity.
-
----
-
-### 🛠️ Technical Skills
-
-- **Languages**: HTML5, CSS3, Scss, JavaScript, TypeScript
-- **Frameworks**: Vue.js, React.js, Next.js, Redux, Bootstrap, Tailwind CSS
-- **Technologies**: Firebase, Git, REST API, Responsive Design
-
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="SASS" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-   <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=rest-api&logoColor=white" alt="REST API" />
-  <img src="https://img.shields.io/badge/Gulp-CF4647?style=for-the-badge&logo=gulp&logoColor=white" alt="Gulp" />
-  <img src="https://img.shields.io/badge/OOP-9F2B68?style=for-the-badge&logo=object-oriented-programming&logoColor=white" alt="OOP" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,nuxt,react,nextjs,ts,js,tailwind,sass,html,css,redux,vite,jest,figma,firebase,nodejs,git,github&perline=9" alt="Tech stack icons" />
 </p>
 
+| Area | Tools |
+| --- | --- |
+| Languages | JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS |
+| Frameworks and UI | Vue 3, Nuxt, React, Next.js, PrimeVue, Bootstrap, Tailwind CSS |
+| State and data | Pinia, Vuex, Redux, TanStack Query, REST APIs |
+| Forms and routing | Vue Router, React Router, React Hook Form, Vuelidate |
+| Testing and build | Jest, Vite, NPM |
+| Tools | Git, GitHub, Figma, Firebase, Node.js |
 
----
+## GitHub stats
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=MohamedGamalOmar&show_icons=true&locale=en&layout=compact" alt="MohamedGamalOmar" /></p>
+<p align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=MohamedGamalOmar&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedGamalOmar&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+<p align="center">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=MohamedGamalOmar&theme=tokyonight&hide_border=true" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=MohamedGamalOmar&show_icons=true&locale=en" alt="MohamedGamalOmar" /></p>
+## Experience
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=MohamedGamalOmar&" alt="MohamedGamalOmar" /></p>
+**Frontend Engineer, E-Systematic | Heliopolis, Cairo** (March 2026 to present)
+- Building frontend features across the 12 core modules of LISTA CRM, a real estate operating platform, using Vue.js, Nuxt and TypeScript.
+- Delivering pipeline, listing and activity management interfaces used by agents and managers across the full sales lifecycle.
+- Implementing performance analytics and team management features that give managers visibility into agent activity and results.
+- Building reusable UI components with PrimeVue, SCSS and Tailwind CSS, with state managed by Pinia.
+
+**Frontend Developer, TurnDigital | El Maadi, Cairo** (April 2025 to February 2026)
+- Contributed to 3 national government platforms (MCIT, Consumer Protection Agency, Misr Quran Radio) serving public users and internal stakeholders.
+- Developed 20+ reusable Vue 3 components shared across multiple large-scale projects.
+- Raised Lighthouse performance scores to 90+ through lazy loading and optimized asset delivery.
+- Managed complex state with Pinia and Vuex, built dynamic multi-step forms with Vuelidate validation, and integrated REST APIs in an Agile/Scrum setup.
+
+**Frontend Developer, Freelance** (October 2023 to February 2025)
+- Built responsive, scalable web applications with Vue.js, React.js and TypeScript.
+- Integrated REST APIs and authentication workflows, and managed state with Pinia, Vuex and Redux.
+- Optimized performance, accessibility and cross-browser compatibility, and delivered client work on schedule.
+
+## Featured projects
+
+### [LISTA CRM](https://listacrm.com)
+`Vue.js` `Nuxt` `TypeScript` `Pinia` `PrimeVue` `SCSS` `Tailwind CSS`
+
+A real estate operating platform that brings 12 core modules (leads, contacts, listings, deals, activities, tasks, calendars, analytics, team management, microsites, campaigns and a Design Studio) into one workspace. I build interfaces for 4 customer tiers (agents, teams, brokerages and enterprises) and connected real estate microsites. Live: [listacrm.com](https://listacrm.com)
+
+### [Misr Quran Radio](https://misrquran.gov.eg/home)
+`Vue.js` `Bootstrap` `SCSS` `Vuex`
+
+The official website of the Holy Quran Radio from Cairo. Live radio streaming with a program schedule that updates on Cairo time, pages for programs, episodes and recordings, and an admin system with CRUD for audio files, recordings, programs and live radio content. Preview: [misrquran.gov.eg/home](https://misrquran.gov.eg/home)
+
+### Consumer Protection Agency (CPA)
+`Vue.js` `Tailwind CSS` `SCSS` `Pinia`
+
+The official National Consumer Protection Agency website, built from scratch. I owned authentication and authorization, profile management, complaint submission and tracking, file uploads with notifications, and informational pages. Includes a multi-step complaint form with validation.
+
+### Ministry of Communications and Information Technology (MCIT)
+`Vue.js` `Tailwind CSS` `Pinia`
+
+The official MCIT website for public users and internal employees. Listing and detail pages for Tenders, Indicators, Vacancies, Media Center and What's New, plus a global print utility that prints only the needed content on detail pages.
+
+### [Kids Kiosk Store](https://github.com/MohamedGamalOmar/KidsKiosk)
+`React.js` `Redux` `TypeScript` `Tailwind CSS`
+
+An e-commerce platform with an admin dashboard for real-time analytics, product management and order tracking. Includes OTP verification, password recovery, cart and checkout with React Hook Form validation. [Preview](https://kidskiosk.vercel.app) | [Code](https://github.com/MohamedGamalOmar/KidsKiosk)
+
+### [Health Care System](https://github.com/MohamedGamalOmar/healthcare)
+`Next.js` `React.js` `TypeScript` `Tailwind CSS`
+
+Patient registration and appointment booking, with admin tools to schedule, confirm and cancel appointments. Integrates Twilio for SMS, Appwrite for file storage and Sentry for monitoring. [Code](https://github.com/MohamedGamalOmar/healthcare)
+
+Also on my profile: [LinkedIn Clone](https://github.com/MohamedGamalOmar/Linkedin-Clone) (React, Redux, Bootstrap, Firebase).
+
+## Education and certifications
+
+- B.Sc. in Computer Science, Benha University (2020 to 2024), GPA 3.18 / 4, graduation project grade Excellent
+- Pro Frontend Engineer, Udemy (2024)
+- Frontend Trainee (React.js), ITI (2023)
+- Introduction to Networks (CCNAv7), Cisco (2022)
+
+## Get in touch
+
+- Email: [mohammedgamal.tech@gmail.com](mailto:mohammedgamal.tech@gmail.com)
+- LinkedIn: [mohamed-gamal-omar](https://www.linkedin.com/in/mohamed-gamal-omar/)
+- Portfolio: [mohamedgamal-tech.vercel.app](https://mohamedgamal-tech.vercel.app)
+- WhatsApp: [wa.me/201021595806](https://wa.me/201021595806)
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e75b6&height=100&section=footer" />
